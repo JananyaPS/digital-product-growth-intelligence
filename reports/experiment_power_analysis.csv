@@ -1,0 +1,4 @@
+scenario_type,baseline_activation_pct,target_activation_pct,absolute_lift_pp,relative_lift_pct,cohens_h,significance_level,target_power_pct,achieved_power_pct,control_sample_size,treatment_sample_size,total_sample_size,hypothetical_incremental_activations_per_1000,recommended_planning_scenario
+Prospective planning assumption,11.25,12.25,1.0,8.88888888888889,0.031060975495691312,0.05,80.0,80.0007061820703,16271,16271,32542,10,False
+Prospective planning assumption,11.25,13.25,2.0,17.77777777777778,0.06104841401374439,0.05,80.0,80.00004764758542,4212,4212,8424,20,True
+Prospective planning assumption,11.25,14.250000000000002,3.0,26.666666666666668,0.09009098848352604,0.05,80.0,80.01869486413125,1935,1935,3870,30,False

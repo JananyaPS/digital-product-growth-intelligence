@@ -1,0 +1,25 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials
+.env
+
+# Raw and processed user-level data
+data/raw/
+data/processed/
+
+# Power BI temporary and unpublished files
+*.pbix
+*.pbi/
+*.pbit.tmp
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
